@@ -1,0 +1,12 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Original challenge files (not part of the solution)
+/*.jpg
+/*.jpeg
+/*.png
+/*.pdf
+/*.js
+/icons
